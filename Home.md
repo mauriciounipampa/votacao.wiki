@@ -2,4 +2,4 @@
 
 ## Requisitos do projeto
 
-* **[US04 - Abrir Reunião](https://github.com/mauriciounipampa/votacao/wiki/US04---Abrir-Reuni%C3%A3o)**
+* US04 - Como Moderador eu quero abrir uma reunião para que os membros possam se registrar e votar. **[Detalhes da História US04](https://github.com/mauriciounipampa/votacao/wiki/Detalhes-da-Hist%C3%B3ria-US04).**
