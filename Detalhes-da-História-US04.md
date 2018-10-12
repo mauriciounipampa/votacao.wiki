@@ -1,1 +1,30 @@
 ## US04 - Como Moderador eu quero abrir uma reunião para que os membros possam se registrar e votar.
+
+# Detalhes da US04
+----------------------
+
+Página com os detalhamentos da história de usuário US04.
+
+## Casos de Uso
+----------------------
+
+| Identificador:      | UC01                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Caso de Uso:        | Abrir Reunião                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| Ator Principal:     | Moderador                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| Pré-condições:      | Estar na página inicial do sistema.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| Pós-condições:      | Reunião aberta com sucesso.                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+|                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Fluxos Principal:   | 1. O caso de uso começa quando o Moderador acessa a página de reuniões. |
+|                     | 2. O Sistema exibe ao Moderador a lista com as reuniões que o mesmo preside. |
+|                     | 3. O Moderador seleciona a reunião que o mesmo deseja abrir. |
+|                     | 4. O Sistema define a reunião como aberta e exibe confirmação ao Moderador. |
+|
+|
+| Fluxos Alternativo: | *.A.1. O Moderador sai do sistema. |
+|
+| Fluxos de Exceção:  |  |
+
+## Protótipos de Tela e Wireframes
+----------------------  
+ 
