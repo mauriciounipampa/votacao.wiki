@@ -24,4 +24,4 @@ Página com os detalhamentos da história de usuário US04.
 
 ## Protótipos de Tela e Wireframes
 ----------------------  
- 
+ ![Tela 1](https://github.com/mauriciounipampa/votacao/blob/master/Imagens/1.png)
