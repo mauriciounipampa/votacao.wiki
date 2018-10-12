@@ -19,11 +19,8 @@ Página com os detalhamentos da história de usuário US04.
 |                     | 2. O Sistema exibe ao Moderador a lista com as reuniões que o mesmo preside. |
 |                     | 3. O Moderador seleciona a reunião que o mesmo deseja abrir. |
 |                     | 4. O Sistema define a reunião como aberta e exibe confirmação ao Moderador. |
-|
-|
-| Fluxos Alternativo: | *.A.1. O Moderador sai do sistema. |
-|
-| Fluxos de Exceção:  |  |
+| Fluxos Alternativos:   | *.A.1. O Moderador sai do sistema. |
+| Fluxos de Exceção:   | Não se aplica. |
 
 ## Protótipos de Tela e Wireframes
 ----------------------  
