@@ -26,3 +26,7 @@ Página com os detalhamentos da história de usuário US04.
 ----------------------  
  ![Tela 1](https://github.com/mauriciounipampa/votacao/blob/master/Imagens/1.png)
 ![Tela 2](https://github.com/mauriciounipampa/votacao/blob/master/Imagens/2.png)
+
+## Diagrama de Classes
+----------------------
+![Diagrama de Classes](https://github.com/mauriciounipampa/votacao/blob/master/Imagens/abre_reuniao.png)
