@@ -31,6 +31,6 @@ Página com os detalhamentos da história de usuário US05.
 ----------------------
  ![Tela 2](https://raw.githubusercontent.com/mauriciounipampa/votacao/master/Imagens/ver_item_de_pauta_pers.png)
 
-## Protótipos de Tela e Wireframes
+## Diagrama de classe
 ----------------------
-![Diagrama1](https://raw.githubusercontent.com/mauriciounipampa/votacao/master/Imagens/ver%20item%20de%20pauta_sim.png)
+![](https://raw.githubusercontent.com/mauriciounipampa/votacao/master/Imagens/diagrama.png)
