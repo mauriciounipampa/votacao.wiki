@@ -24,3 +24,9 @@ Página com os detalhamentos da história de usuário US05.
 |                     | 3. O Moderador seleciona item customizado |
 |                     | 4. O Sistema exibe informação de confirmação| |
 | Fluxos de Exceção:   | Não se aplica. |
+
+## Protótipos de Tela e Wireframes
+----------------------  
+ ![Tela 1](https://raw.githubusercontent.com/mauriciounipampa/votacao/master/Imagens/ver%20item%20de%20pauta_sim.png)
+----------------------
+ ![Tela 2](https://raw.githubusercontent.com/mauriciounipampa/votacao/master/Imagens/ver_item_de_pauta_pers.png)
