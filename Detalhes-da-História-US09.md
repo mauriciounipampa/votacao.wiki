@@ -1,0 +1,1 @@
+US09 - Como Membro eu quero me registrar em uma reunião aberta para participar das votações.
