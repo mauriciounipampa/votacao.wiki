@@ -1,0 +1,1 @@
+US06 - Como Moderador eu quero enviar para votação as opções de voto definidos para cada item de pauta.
