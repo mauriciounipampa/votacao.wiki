@@ -1,0 +1,1 @@
+US11 - Como Membro eu quero votar em uma das opções definidas para o item de pauta em discussão.
