@@ -1,0 +1,1 @@
+US08 - Como Moderador eu quero visualizar o resultado sintético e analítico da votação do item de pauta tão logo ela termine.
