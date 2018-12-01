@@ -25,7 +25,7 @@ Página com os detalhamentos da história de usuário US04.
 ## Protótipos de Tela e Wireframes
 ----------------------  
  ![Tela 1](https://github.com/mauriciounipampa/votacao/blob/master/Imagens/1.png)
-![Tela 2](https://github.com/mauriciounipampa/votacao/blob/master/Imagens/2.png)
+![Tela 2]("https://github.com/mauriciounipampa/votacao/blob/master/Imagens/2.png")
 
 ## Diagrama de Classes
 ----------------------
