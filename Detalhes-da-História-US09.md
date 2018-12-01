@@ -27,5 +27,5 @@ Página com os detalhamentos da história de usuário US09.
 
 ## Protótipos de Tela e Wireframes
 ----------------------  
- ![Tela 1](https://github.com/mauriciounipampa/votacao/blob/master/Imagens/6.png)
- ![Tela 2](https://github.com/mauriciounipampa/votacao/blob/master/Imagens/7.png)
+![Tela 1](https://github.com/mauriciounipampa/votacao/blob/master/documenta%C3%A7%C3%A3o/imagens/6.png?raw=true)
+![Tela 2](https://github.com/mauriciounipampa/votacao/blob/master/documenta%C3%A7%C3%A3o/imagens/7.png?raw=true)
