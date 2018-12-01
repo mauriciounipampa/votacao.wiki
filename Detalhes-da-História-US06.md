@@ -29,7 +29,7 @@ Página com os detalhamentos da história de usuário US06.
 
 ## Protótipos de Tela e Wireframes
 ----------------------  
-![tela](votacao/documentação/imagens/1.png)
+
       
 
 
