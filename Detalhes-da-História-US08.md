@@ -25,4 +25,4 @@ Página com os detalhamentos da história de usuário US08.
 
 ## Protótipos de Tela e Wireframes
 ----------------------  
- ![Tela 1](https://github.com/mauriciounipampa/votacao/blob/master/Imagens/8.png)
+ ![Tela 1](https://github.com/mauriciounipampa/votacao/blob/master/documenta%C3%A7%C3%A3o/imagens/8.png?raw=true)
